@@ -9,7 +9,7 @@ variants from recent papers (GRPO, Dr. GRPO, DAPO clip-higher, "Lite PPO", GSPO)
 internal analytics tools. It has to be *correct*, not plausible, which is exactly what an execution
 reward measures.
 
-## Results (BIRD dev, 1,532 scored questions, Qwen2.5-Coder-1.5B, one A800 40 GB)
+## Results (BIRD, 1,532 scored questions, Qwen2.5-Coder-1.5B, one A800 40 GB)
 
 | model | EX (greedy) | simple | moderate | challenging | pass@1 (T=1) | pass@16 (T=1) |
 | --- | --- | --- | --- | --- | --- | --- |
